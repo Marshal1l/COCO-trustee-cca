@@ -1,9 +1,0 @@
-name: KBS Container Image Build
-on:
-  pull_request:
-    branches: [ "main" ]
-
-jobs:
-  check_kbs_image_build:
-    uses: ./.github/workflows/build-kbs-image.yml
-    secrets: inherit
